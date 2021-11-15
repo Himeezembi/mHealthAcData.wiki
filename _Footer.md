@@ -1,0 +1,3 @@
+1.Clinical research
+Pregnancy in women with heart disease in sub-Saharan AfricaLa grossesse des femmes atteintes de cardiopathie en Afrique subsaharienne
+Author links open overlay panelMabouryDiaoaAdamaKaneaMouhamadou BambaNdiayeaAlassaneMbayeaMalickBodianaMouhamadoul MounirDiaaMoustaphaSarraAbdoulKaneaJean-JacquesMonsuezbSerigne AbdouBaa
