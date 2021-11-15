@@ -26,7 +26,8 @@ https://ieeexplore.ieee.org/abstract/document/6100820
 Accelerometer based robotic joint orientation estimation
 
 
-Have a great weekend and greetings,
+https://www.mdpi.com/2072-666X/10/3/180/pdf
 
-Kindest Regards,
-Himee
+https://www.osapublishing.org/abstract.cfm?uri=BRAIN-2018-JTu3A.64
+
+(review-like publication: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982329/ 
